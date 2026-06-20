@@ -1,0 +1,10 @@
+{
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/proposal-response",
+      "destination": "/api/proposal-response"
+    }
+  ]
+}
